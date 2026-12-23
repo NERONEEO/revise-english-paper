@@ -1,0 +1,4 @@
+interface:
+  display_name: "英文论文写作与回译润色"
+  short_description: "梳理英文论文的论证、核对证据，并按个人习惯保留非神经回译稿的句式"
+  default_prompt: "请用 $revise-english-paper 按我的流程处理这篇英文论文，先写好英文并译成中文，中译英前检查本机并与我沟通，只用非神经回译，最后保留回译句式润色。"
